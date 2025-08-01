@@ -1,0 +1,146 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 1,
+      "title": "Kung Pao Chicken",
+      "thumbnail": "https://www.onceuponachef.com/images/2018/05/Kung-Pao-Chicken-16-scaled-1120x1382.jpg",
+      "price": 13.82,
+      "rating": 4.3
+    },
+    {
+      "id": 2,
+      "title": "Stir Fry Noodles",
+      "thumbnail": "https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg",
+      "price": 12.47,
+      "rating": 4.1
+    },
+    {
+      "id": 3,
+      "title": "Chopped Vegetable Dish ",
+      "thumbnail": "https://images.pexels.com/photos/18968670/pexels-photo-18968670.jpeg",
+      "price": 15.24,
+      "rating": 4.5
+    },
+    {
+      "id": 4,
+      "title": "Lo Mein Noodles",
+      "thumbnail": "https://www.recipetineats.com/tachyon/2019/11/Lo-Mein_5.jpg?resize=900%2C1260&zoom=0.72",
+      "price": 9.99,
+      "rating": 4.0
+    },
+    {
+      "id": 5,
+      "title": "Fried Rice",
+      "thumbnail": "https://www.sharmispassions.com/wp-content/uploads/2018/03/chicken-fried-rice3.jpg",
+      "price": 11.35,
+      "rating": 3.9
+    },
+    {
+      "id": 6,
+      "title": "Chow Mein",
+      "thumbnail": "https://natashaskitchen.com/wp-content/uploads/2020/03/Chicken-Chow-Mein-3-1024x1536.jpg",
+      "price": 10.75,
+      "rating": 4.2
+    },
+    {
+    "id": 7,
+    "title": "Mapo Tofu",
+    "thumbnail": "https://thewoksoflife.com/wp-content/uploads/2019/06/mapo-tofu-10-1157x1536.jpg",
+    "price": 11.60,
+    "rating": 4.3
+  },
+  {
+    "id": 8,
+    "title": "Peking Duck",
+    "thumbnail": "https://static01.nyt.com/images/2019/01/28/dining/kc-peking-duck/kc-peking-duck-jumbo-v2.jpg?quality=75&auto=webp",
+    "price": 19.95,
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "title": "Char Siu Pork",
+    "thumbnail": "https://omnivorescookbook.com/wp-content/uploads/2022/09/220908_Air-Fryer-Char-Siu-Pork_6.jpg",
+    "price": 15.25,
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "title": "Szechuan Beef",
+    "thumbnail": "https://www.krumpli.co.uk/wp-content/uploads/2021/04/Szechuan-beef-stir-fry-with-Noodles-5.jpg.webp",
+    "price": 14.80,
+    "rating": 4.5
+  },
+  {
+    "id": 11,
+    "title": "Dim Sum Platter",
+    "thumbnail": "https://www.shutterstock.com/image-photo/asia-traditional-food-steamed-dumpling-600nw-2149937271.jpg",
+    "price": 13.30,
+    "rating": 4.6
+  },
+  {
+    "id": 12,
+    "title": "Beef Chow Fun",
+    "thumbnail": "https://www.shutterstock.com/image-photo/asia-traditional-food-steamed-dumpling-600nw-2149937271.jpg",
+    "price": 12.90,
+    "rating": 4.2
+  },
+  {
+    "id": 13,
+    "title": "Wonton Soup",
+    "thumbnail": "https://takestwoeggs.com/wp-content/uploads/2024/10/Wonton-Soup-Lifestyle-Overhead.webp",
+    "price": 8.45,
+    "rating": 4.1
+  },
+  {
+    "id": 14,
+    "title": "Chinese BBQ Ribs",
+    "thumbnail": "https://omnivorescookbook.com/wp-content/uploads/2020/11/201113_Chinese-BBQ-Ribs_2-1-1024x1536.jpg",
+    "price": 16.50,
+    "rating": 4.6
+  },
+  {
+    "id": 15,
+    "title": "Steamed Dumplings",
+    "thumbnail": "https://www.bhg.com/thmb/LsKeVxOUBAaoDAYQ1HLVAV3xccc=/750x0/filters:no_upscale():max_bytes(150000):strip_icc()/bhg-pork-and-shitake-steamed-dumplings-FmOg5-5J4gv94CccQYTVph-0ef0a4a8987244759154f9e5e1b1819e.jpg",
+    "price": 9.75,
+    "rating": 4.3
+  },
+  {
+    "id": 16,
+    "title": "Dan Dan Noodles",
+    "thumbnail": "https://takestwoeggs.com/wp-content/uploads/2022/02/Dan-Dan-Noodles-Dan-Dan-Mian-5overhead-sq.jpg",
+    "price": 11.10,
+    "rating": 4.4
+  },
+  {
+    "id": 17,
+    "title": "Egg Foo Young",
+    "thumbnail": "https://www.saveur.com/uploads/2014/04/SaveurHol20_Day4_1066_egg_foo_young_4x5-scaled.jpg?dpr=1.5&format=auto&optimize=high&width=450",
+    "price": 10.20,
+    "rating": 4.2
+  },
+  {
+    "id": 18,
+    "title": "Hunan Chicken",
+    "thumbnail": "https://omnivorescookbook.com/wp-content/uploads/2025/03/250227_Hunan-Chicken_3-1024x1536.jpg",
+    "price": 13.00,
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "title": "Scallion Pancakes",
+    "thumbnail": "https://images.immediate.co.uk/production/volatile/sites/30/2025/02/Scallion-pancakes-d62602a.jpg?quality=90&webp=true&resize=700,636",
+    "price": 7.90,
+    "rating": 4.1
+  },
+  {
+    "id": 20,
+    "title": "Crispy Duck Rolls",
+    "thumbnail": "https://cookingorgeous.com/wp-content/uploads/2022/11/crispy-duck-spring-rolls-21-1024x683.jpg",
+    "price": 12.35,
+    "rating": 4.5
+  }
+  
+  ]
+}
