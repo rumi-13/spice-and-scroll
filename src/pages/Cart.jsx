@@ -53,61 +53,61 @@ const Cart = () => {
 
           <div className="bg-white rounded-2xl shadow-lg p-6">
             {/* Cart Items */}
-            <div className="space-y-4 mb-6">
-              {cart.map((item) => (
-                <div
-                  key={item.id}
-                  className="flex items-center justify-between p-4 border border-gray-200 rounded-lg"
-                >
-                  {/* Item Info */}
-                  <div className="flex-1">
-                    <h4 className="font-sans font-semibold text-slate-950 mb-1">
-                      {item.title}
-                    </h4>
-                    <p className="font-sans text-sm text-gray-600">
-                      ${item.price.toFixed(2)}
-                    </p>
-                    <p className="font-sans text-sm text-slate-800">
-                      Quantity: {item.quantity}
-                    </p>
-                  </div>
+           <div className="space-y-4 mb-6">
+  {cart.map((item) => {
+    if (!item) return null;
 
-                  {/* Quantity +/- */}
-                  <div className="flex items-center gap-3">
-                    <div className="flex items-center border border-gray-300 rounded-lg">
-                      <button
-                        className="p-2 hover:bg-gray-100"
-                        onClick={() => decrement(item)}
-                      >
-                        <FiMinus className="w-4 h-4" />
-                      </button>
-                      <span className="px-3 py-2 text-sm font-medium">
-                        {item.quantity}
-                      </span>
-                      <button
-                        className="p-2 hover:bg-gray-100"
-                        onClick={() => increment(item)}
-                      >
-                        <FiPlus className="w-4 h-4" />
-                      </button>
-                    </div>
+    return (
+     <div 
+  key={item.id}
+  className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 p-4 border border-gray-200 rounded-lg"
+>
+  {/* Item Info */}
+  <div className="flex-1">
+    <h4 className="font-sans font-semibold text-slate-950 mb-1">
+      {item.title}
+    </h4>
+    <p className="font-sans text-sm text-gray-600">
+      ${item.price.toFixed(2)}
+    </p>
+  </div>
 
-                    <button
-                      className="p-2 text-red-500 hover:text-red-700"
-                      onClick={() => removeItem(item)}
-                    >
-                      <FiTrash2 className="w-4 h-4" />
-                    </button>
+  {/* Quantity Buttons, Delete & Price */}
+  <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 justify-between w-full sm:w-auto">
+    {/* Quantity Controls */}
+    <div className="flex items-center border border-gray-300 rounded-lg">
+      <button className="p-2 hover:bg-gray-100" onClick={() => decrement(item)}>
+        <FiMinus className="w-4 h-4" />
+      </button>
+      <span className="px-3 py-2 text-sm font-medium">
+        {item.quantity}
+      </span>
+      <button className="p-2 hover:bg-gray-100" onClick={() => increment(item)}>
+        <FiPlus className="w-4 h-4" />
+      </button>
+    </div>
 
-                    <div className="text-right min-w-[4rem]">
-                      <p className="font-sans font-semibold text-gray-900">
-                        ${(item.price * item.quantity).toFixed(2)}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
+    {/* Remove Button */}
+    <button
+      className="p-2 text-red-500 hover:text-red-700"
+      onClick={() => removeItem(item)}
+    >
+      <FiTrash2 className="w-4 h-4" />
+    </button>
+
+    {/* Total Price */}
+    <div className="text-right min-w-[5rem]">
+      <p className="font-sans font-semibold text-gray-900">
+        ${(item.price * item.quantity).toFixed(2)}
+      </p>
+    </div>
+  </div>
+</div>
+
+    );
+  })}
+</div>
+
 
             {/* Total Price */}
             <div className="border-t pt-4">
